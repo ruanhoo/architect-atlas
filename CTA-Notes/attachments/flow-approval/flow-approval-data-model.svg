@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Flow Approval data model</title>
+  <defs>
+    <style>
+      .ent { fill: #ffffff; stroke: #032d60; stroke-width: 1.4; }
+      .hdr { fill: #032d60; }
+      .sys { fill: #ffffff; stroke: #706e6b; stroke-width: 1.4; }
+      .shdr { fill: #706e6b; }
+      .hdrt { fill: #fff; font-size: 13px; font-weight: 600; }
+      .f { fill: #181818; font-size: 11.5px; }
+      .k { fill: #0176d3; font-size: 11.5px; font-weight: 600; }
+      .md { fill: none; stroke: #032d60; stroke-width: 2.2; }
+      .lk { fill: none; stroke: #5c6b7a; stroke-width: 1.5; stroke-dasharray: 6 4; }
+      .lbl { fill: #3e3e3c; font-size: 11px; font-weight: 600; }
+      .cf { fill: #032d60; font-size: 13px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <!-- ApprovalSubmission -->
+  <rect class="ent" x="360" y="20" width="260" height="168" rx="6"/>
+  <path class="hdr" d="M366,20 H614 A6,6 0 0 1 620,26 V46 H360 V26 A6,6 0 0 1 366,20 z"/>
+  <text class="hdrt" x="490" y="38" text-anchor="middle">ApprovalSubmission</text>
+  <text class="k" x="372" y="66">RelatedRecordId (polymorphic)</text>
+  <text class="k" x="372" y="84">FlowOrchestrationInstanceId</text>
+  <text class="f" x="372" y="102">OwnerId (User / Group / Queue)</text>
+  <text class="f" x="372" y="120">SubmittedById</text>
+  <text class="f" x="372" y="138">Status: InProgress · Approved · Rejected ·</text>
+  <text class="f" x="372" y="154">  Recalled · Canceled · Errored · Suspended</text>
+  <text class="f" x="372" y="174">DoesSendApprovalEmail · Comments</text>
+
+  <!-- ApprovalWorkItem -->
+  <rect class="ent" x="90" y="262" width="300" height="158" rx="6"/>
+  <path class="hdr" d="M96,262 H384 A6,6 0 0 1 390,268 V288 H90 V268 A6,6 0 0 1 96,262 z"/>
+  <text class="hdrt" x="240" y="280" text-anchor="middle">ApprovalWorkItem</text>
+  <text class="k" x="102" y="308">ApprovalSubmissionId (master-detail)</text>
+  <text class="k" x="102" y="326">FlowOrchestrationWorkItemId</text>
+  <text class="f" x="102" y="344">AssignedToId · ReviewedById · ReviewedDate</text>
+  <text class="f" x="102" y="362">ApprovalConditionName (step label)</text>
+  <text class="f" x="102" y="380">Status: Assigned · Approved · Rejected ·</text>
+  <text class="f" x="102" y="396">  Recalled · Withdrawn · Canceled · Errored</text>
+  <text class="f" x="102" y="412">RelatedRecordId · IsAutoReviewed · Comments</text>
+
+  <!-- ApprovalSubmissionDetail -->
+  <rect class="ent" x="590" y="262" width="330" height="140" rx="6"/>
+  <path class="hdr" d="M596,262 H914 A6,6 0 0 1 920,268 V288 H590 V268 A6,6 0 0 1 596,262 z"/>
+  <text class="hdrt" x="755" y="280" text-anchor="middle">ApprovalSubmissionDetail (audit)</text>
+  <text class="k" x="602" y="308">ApprovalSubmissionId (master-detail)</text>
+  <text class="k" x="602" y="326">ApprovalWorkItemId (optional lookup)</text>
+  <text class="f" x="602" y="344">ActionName: Review · Reassign · Recall ·</text>
+  <text class="f" x="602" y="360">  Cancel · Override</text>
+  <text class="f" x="602" y="378">ActionChannelName: ScreenFlow · Email · InvocableAction</text>
+  <text class="f" x="602" y="394">ActionPerformerRole: Assignee · Delegate · Admin · …</text>
+
+  <!-- Orchestration and record -->
+  <rect class="sys" x="20" y="60" width="230" height="44" rx="6"/>
+  <text class="f" x="135" y="80" text-anchor="middle" font-weight="600">FlowOrchestrationInstance</text>
+  <text class="f" x="135" y="96" text-anchor="middle" fill="#706e6b">orchestration run</text>
+  <rect class="sys" x="730" y="60" width="230" height="44" rx="6"/>
+  <text class="f" x="845" y="80" text-anchor="middle" font-weight="600">Any record</text>
+  <text class="f" x="845" y="96" text-anchor="middle" fill="#706e6b">e.g. Grant_Application__c, Case</text>
+  <rect class="sys" x="20" y="180" width="230" height="44" rx="6"/>
+  <text class="f" x="135" y="200" text-anchor="middle" font-weight="600">FlowOrchestrationWorkItem</text>
+  <text class="f" x="135" y="216" text-anchor="middle" fill="#706e6b">shown in the Work Guide</text>
+
+  <!-- master-detail: Submission -> WorkItem / Detail -->
+  <path class="md" d="M430,188 V230 H240 V262"/>
+  <path class="md" d="M550,188 V230 H740 V262"/>
+  <text class="cf" x="436" y="206">1</text><text class="cf" x="246" y="256">*</text>
+  <text class="cf" x="556" y="206">1</text><text class="cf" x="746" y="256">*</text>
+  <text class="lbl" x="300" y="224">master-detail</text>
+  <text class="lbl" x="600" y="224">master-detail</text>
+
+  <!-- workitem -> detail -->
+  <path class="lk" d="M390,340 H590"/>
+  <text class="lbl" x="490" y="334" text-anchor="middle">0..1 → *  ApprovalWorkItemId</text>
+
+  <!-- lookups -->
+  <path class="lk" d="M360,82 H250"/>
+  <path class="lk" d="M620,82 H730"/>
+  <path class="lk" d="M135,224 V262"/>
+
+  <!-- legend -->
+  <path class="md" d="M680,20 H710"/><text class="lbl" x="716" y="24">master-detail</text>
+  <path class="lk" d="M810,20 H840"/><text class="lbl" x="846" y="24">lookup</text>
+</svg>

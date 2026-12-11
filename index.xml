@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Alan&#039;s Architect Atlas</title>
+      <link>https://ruanhoo.github.io/architect-atlas</link>
+      <description>Last 10 notes on Alan&#039;s Architect Atlas</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>LDV Best Practices</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Data-Management/LDV/ldv-best-practices</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Data-Management/LDV/ldv-best-practices</guid>
+    <description><![CDATA[ Condensed from the Best Practices for Deployments with Large Data Volumes guide. ]]></description>
+    <pubDate>Fri, 11 Dec 2026 10:03:09 GMT</pubDate>
+  </item><item>
+    <title>Large Data Volumes (LDV)</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Data-Management/LDV/ldv</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Data-Management/LDV/ldv</guid>
+    <description><![CDATA[ Topics What Counts as LDV Why LDV Causes Problems Data Skew — Ownership · Lookup/Account · Junction Indexes — Selectivity · Index-bypass cases Skinny Tables Sharing &amp; LDV Archiving &amp; Data Retention — details in data-archiving-and-backup Batch Processing &amp; LDV Reporting on LDV Design Chec... ]]></description>
+    <pubDate>Fri, 11 Dec 2026 10:03:09 GMT</pubDate>
+  </item><item>
+    <title>2. Role Hierarchy</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Security/Permissions--and--Sharing/02-role-hierarchy</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Security/Permissions--and--Sharing/02-role-hierarchy</guid>
+    <description><![CDATA[ Role Hierarchy Managers inherit the same access as their subordinates for standard objects (and custom objects unless Grant Access Using Hierarchies is off) Access applies to records owned by subordinates and records shared with them Peers within the same role do not automatically see each other’s r... ]]></description>
+    <pubDate>Fri, 11 Dec 2026 10:02:09 GMT</pubDate>
+  </item><item>
+    <title>Flow Approval Processes (vs Classic Approval Processes)</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/SF-Solutioning/Choosing-the-Right-Capability/flow-approval-processes</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/SF-Solutioning/Choosing-the-Right-Capability/flow-approval-processes</guid>
+    <description><![CDATA[ Flow Approval Processes are approvals built in Flow Builder on top of Flow Orchestration. ]]></description>
+    <pubDate>Sat, 05 Dec 2026 14:45:25 GMT</pubDate>
+  </item><item>
+    <title>1. Organization-Wide Defaults</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Security/Permissions--and--Sharing/01-organization-wide-defaults</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Security/Permissions--and--Sharing/01-organization-wide-defaults</guid>
+    <description><![CDATA[ Organization-Wide Defaults (OWD) Sets the default level of access users have to each other’s records Only way to restrict access to a record Changes require a full sharing recalculation — can take a very long time on large orgs Options (per object): Private, Public Read Only, Public Read/Write (and ... ]]></description>
+    <pubDate>Fri, 04 Dec 2026 04:41:30 GMT</pubDate>
+  </item><item>
+    <title>Business Rules Engine (BRE) — Overview</title>
+    <link>https://ruanhoo.github.io/architect-atlas/Industry-Cloud/Common-Component/Business-Rules-Engine/01-business-rules-engine-overview</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/Industry-Cloud/Common-Component/Business-Rules-Engine/01-business-rules-engine-overview</guid>
+    <description><![CDATA[ Business Rules Engine is a shared Industries component (not specific to one cloud) for building eligibility, qualification, pricing and calculation logic outside of code. ]]></description>
+    <pubDate>Sat, 28 Nov 2026 13:02:19 GMT</pubDate>
+  </item><item>
+    <title>Expression Sets</title>
+    <link>https://ruanhoo.github.io/architect-atlas/Industry-Cloud/Common-Component/Business-Rules-Engine/02-expression-sets</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/Industry-Cloud/Common-Component/Business-Rules-Engine/02-expression-sets</guid>
+    <description><![CDATA[ The calculation engine of BRE. An expression set is a sequence of steps run in order, built in Expression Set Builder. ]]></description>
+    <pubDate>Sat, 28 Nov 2026 13:02:19 GMT</pubDate>
+  </item><item>
+    <title>Decision Matrices and Decision Tables</title>
+    <link>https://ruanhoo.github.io/architect-atlas/Industry-Cloud/Common-Component/Business-Rules-Engine/03-decision-matrices-and-decision-tables</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/Industry-Cloud/Common-Component/Business-Rules-Engine/03-decision-matrices-and-decision-tables</guid>
+    <description><![CDATA[ Together these are BRE lookup tables, usable as a 02-expression-sets Lookup Table step, directly in Flow, or via API. ]]></description>
+    <pubDate>Sat, 28 Nov 2026 13:02:19 GMT</pubDate>
+  </item><item>
+    <title>Hands-On: Student Scholarship Calculator</title>
+    <link>https://ruanhoo.github.io/architect-atlas/Industry-Cloud/Common-Component/Business-Rules-Engine/02a-expression-set-hands-on-scholarship</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/Industry-Cloud/Common-Component/Business-Rules-Engine/02a-expression-set-hands-on-scholarship</guid>
+    <description><![CDATA[ A step-by-step build of an expression set from scratch. For the concepts (resources, step elements, versioning), see 02-expression-sets. ]]></description>
+    <pubDate>Sat, 28 Nov 2026 12:46:28 GMT</pubDate>
+  </item><item>
+    <title>Decision Explainer</title>
+    <link>https://ruanhoo.github.io/architect-atlas/Industry-Cloud/Common-Component/Business-Rules-Engine/04-decision-explainer</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/Industry-Cloud/Common-Component/Business-Rules-Engine/04-decision-explainer</guid>
+    <description><![CDATA[ A service that records and surfaces why a business rule produced a specific result. Part of 01-business-rules-engine-overview. ]]></description>
+    <pubDate>Sat, 28 Nov 2026 02:02:56 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
