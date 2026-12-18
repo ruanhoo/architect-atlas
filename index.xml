@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Alan&#039;s Architect Atlas</title>
+      <link>https://ruanhoo.github.io/architect-atlas</link>
+      <description>Last 10 notes on Alan&#039;s Architect Atlas</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>6. Territory Management (Hierarchy &amp; ETM)</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Security/Permissions--and--Sharing/06-territory-management</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Security/Permissions--and--Sharing/06-territory-management</guid>
+    <description><![CDATA[ Territory Management (Hierarchy &amp; ETM) A second hierarchy (in addition to role hierarchy) — single-dimensional, structured by any business dimension Applies to: Account, Opportunity, and master/detail children of those objects When enabled: you manage both hierarchies — sharing is more complex B... ]]></description>
+    <pubDate>Fri, 18 Dec 2026 14:42:41 GMT</pubDate>
+  </item><item>
+    <title>Bulk API &amp; Cursors</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Data-Management/LDV/bulk-api-and-cursors</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Data-Management/LDV/bulk-api-and-cursors</guid>
+    <description><![CDATA[ Sample Build Scenario — “Meridian Retail” Used throughout this note to make each feature concrete. ]]></description>
+    <pubDate>Fri, 18 Dec 2026 12:33:12 GMT</pubDate>
+  </item><item>
+    <title>Governor Limits and Best Practices</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Deployment--and--Dev-Lifecycle/governor-limits-and-best-practices</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Deployment--and--Dev-Lifecycle/governor-limits-and-best-practices</guid>
+    <description><![CDATA[ Salesforce Limits Cheatsheet Salesforce Limits Official Quick Reference Guide (covers most platform limits; not SF Functions / all feature-license allocations) Quick Reference Image (Provided by Krishna Avva): Mind map source (values below verified against official docs; corrections noted where the ... ]]></description>
+    <pubDate>Fri, 18 Dec 2026 12:33:12 GMT</pubDate>
+  </item><item>
+    <title>Files vs Attachments vs Notes vs Documents vs Content</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/System-Landscape/Other-Key-Elements/files-attachments-notes-and-content</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/System-Landscape/Other-Key-Elements/files-attachments-notes-and-content</guid>
+    <description><![CDATA[ The five options OptionPurpose per Salesforce HelpData modelStatusFiles (Files Home)Upload, store, find, follow, share and collaborate on files; post to Chatter; attach to records; share with customersContentDocument (the file), ContentVersion (each version), ContentDocumentLink (sharing to a record... ]]></description>
+    <pubDate>Fri, 18 Dec 2026 12:33:12 GMT</pubDate>
+  </item><item>
+    <title>Document Management Systems</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/System-Landscape/document-management-systems</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/System-Landscape/document-management-systems</guid>
+    <description><![CDATA[ What is a DMS? A DMS is a document management system. ]]></description>
+    <pubDate>Fri, 18 Dec 2026 12:33:12 GMT</pubDate>
+  </item><item>
+    <title>Integration Patterns</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Integration/01-patterns</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Integration/01-patterns</guid>
+    <description><![CDATA[ (Salesforce Integration Patterns and Practices) The Six Canonical Patterns 1. ]]></description>
+    <pubDate>Fri, 18 Dec 2026 12:22:29 GMT</pubDate>
+  </item><item>
+    <title>REST API</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Integration/10-rest-api</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Integration/10-rest-api</guid>
+    <description><![CDATA[ (REST API Developer Guide) Overview Stateless, resource-based API using standard HTTP methods Supports JSON and XML (JSON default) Authentication: OAuth 2.0 Bearer token in Authorization header Base URL: https://&lt;instance&gt;.salesforce.com/services/data/vXX.X/ Core Operations (REST API Resources... ]]></description>
+    <pubDate>Fri, 18 Dec 2026 12:22:29 GMT</pubDate>
+  </item><item>
+    <title>Bulk API: States, Limits and PK Chunking</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Integration/17-bulk-api</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Integration/17-bulk-api</guid>
+    <description><![CDATA[ Reference sheet for the details around Bulk API 1.0 and 2.0. ]]></description>
+    <pubDate>Fri, 18 Dec 2026 12:22:29 GMT</pubDate>
+  </item><item>
+    <title>Streaming API (PushTopic)</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Integration/22-streaming-api</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Integration/22-streaming-api</guid>
+    <description><![CDATA[ (Streaming API Developer Guide) What It Is Server-push mechanism based on CometD (Bayeux protocol over HTTP long-polling) Delivers near-real-time notifications to subscribed clients when Salesforce data changes Legacy — largely superseded by Platform Events and Change Data Capture for new work PushT... ]]></description>
+    <pubDate>Fri, 18 Dec 2026 12:22:29 GMT</pubDate>
+  </item><item>
+    <title>Salesforce Connect &amp; External Objects</title>
+    <link>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Integration/32-salesforce-connect</link>
+    <guid>https://ruanhoo.github.io/architect-atlas/CTA-Notes/Integration/32-salesforce-connect</guid>
+    <description><![CDATA[ (Salesforce Connect) (External Objects) What It Is Platform feature that maps external system data to External Objects in Salesforce — without copying the data Data is fetched in real time from the external system on demand External Objects appear in the UI like standard/custom objects (related list... ]]></description>
+    <pubDate>Fri, 18 Dec 2026 12:22:29 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>

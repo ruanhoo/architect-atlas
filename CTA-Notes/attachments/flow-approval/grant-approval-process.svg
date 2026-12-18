@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 1150" width="980" height="1150" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Grant Application Flow Approval Process</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/>
+    </marker>
+    <marker id="arrGo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b86e00"/>
+    </marker>
+    <style>
+      .ln { fill: none; stroke: #5c6b7a; stroke-width: 1.6; }
+      .go { fill: none; stroke: #b86e00; stroke-width: 1.8; stroke-dasharray: 6 4; }
+      .stage { fill: #ffffff; stroke: #032d60; stroke-width: 1.4; }
+      .hdr { fill: #032d60; }
+      .hdrt { fill: #ffffff; font-size: 13px; font-weight: 600; }
+      .t { fill: #181818; font-size: 12px; }
+      .tb { fill: #181818; font-size: 12px; font-weight: 600; }
+      .lbl { fill: #3e3e3c; font-size: 11px; }
+      .lblb { fill: #3e3e3c; font-size: 11px; font-weight: 600; }
+      .dec { fill: #fff4e5; stroke: #dd7a01; stroke-width: 1.4; }
+      .dect { fill: #181818; font-size: 12px; font-weight: 600; }
+      .ok { fill: #e3f5e8; stroke: #2e844a; stroke-width: 1.4; }
+      .no { fill: #feecea; stroke: #ba0517; stroke-width: 1.4; }
+      .rw { fill: #fff4e5; stroke: #b86e00; stroke-width: 1.4; }
+      .rc { fill: #f3f3f3; stroke: #706e6b; stroke-width: 1.4; }
+      .pill { fill: #e6f7f4; stroke: #0b827c; stroke-width: 1.4; }
+      .chipA { fill: #0176d3; }
+      .chipB { fill: #706e6b; }
+      .chipt { fill: #ffffff; font-size: 10px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- Triggers -->
+  <rect class="pill" x="320" y="16" width="320" height="40" rx="20"/>
+  <text class="tb" x="480" y="34" text-anchor="middle">Record-triggered start</text>
+  <text class="lbl" x="480" y="49" text-anchor="middle">Status__c changes to Submitted</text>
+
+  <rect class="pill" x="720" y="16" width="220" height="40" rx="20"/>
+  <text class="tb" x="830" y="34" text-anchor="middle">Recall path</text>
+  <text class="lbl" x="830" y="49" text-anchor="middle">pathType = ApprovalRecall</text>
+
+  <path class="ln" d="M480,56 V98" marker-end="url(#arr)"/>
+  <path class="ln" d="M830,56 V78" marker-end="url(#arr)"/>
+
+  <!-- Recall cleanup -->
+  <rect class="rc" x="720" y="80" width="220" height="62" rx="6"/>
+  <text class="tb" x="830" y="100" text-anchor="middle">Recall Cleanup</text>
+  <rect class="chipB" x="734" y="110" width="70" height="16" rx="3"/><text class="chipt" x="769" y="122" text-anchor="middle">Background</text>
+  <text class="t" x="810" y="123">Status = Recalled + bell</text>
+
+  <!-- Stage 1: Officer Review -->
+  <rect class="stage" x="300" y="100" width="360" height="98" rx="6"/>
+  <path class="hdr" d="M306,100 H654 A6,6 0 0 1 660,106 V124 H300 V106 A6,6 0 0 1 306,100 z"/>
+  <text class="hdrt" x="314" y="117">Stage 1 · Officer Review</text>
+  <rect class="chipB" x="314" y="134" width="70" height="16" rx="3"/><text class="chipt" x="349" y="146" text-anchor="middle">Background</text>
+  <text class="t" x="392" y="147">Status = Under Review</text>
+  <rect class="chipA" x="314" y="158" width="70" height="16" rx="3"/><text class="chipt" x="349" y="170" text-anchor="middle">Approval</text>
+  <text class="t" x="392" y="171">User from Officer__c lookup</text>
+  <text class="lbl" x="392" y="188">record locked · approver can edit · custom email</text>
+
+  <path class="ln" d="M480,198 V234" marker-end="url(#arr)"/>
+
+  <!-- Stage 2: Supervisor Review -->
+  <rect class="stage" x="300" y="236" width="360" height="76" rx="6"/>
+  <path class="hdr" d="M306,236 H654 A6,6 0 0 1 660,242 V260 H300 V242 A6,6 0 0 1 306,236 z"/>
+  <text class="hdrt" x="314" y="253">Stage 2 · Supervisor Review</text>
+  <rect class="chipA" x="314" y="270" width="70" height="16" rx="3"/><text class="chipt" x="349" y="282" text-anchor="middle">Approval</text>
+  <text class="t" x="392" y="283">Grant Supervisors queue</text>
+  <text class="lbl" x="392" y="300">email quotes the officer's decision and comments</text>
+
+  <path class="ln" d="M480,312 V334" marker-end="url(#arr)"/>
+
+  <!-- Decision: Review Outcome -->
+  <polygon class="dec" points="480,336 580,370 480,404 380,370"/>
+  <text class="dect" x="480" y="374" text-anchor="middle">Review Outcome</text>
+
+  <!-- Fan-out -->
+  <path class="ln" d="M480,404 V430"/>
+  <path class="ln" d="M180,430 H840"/>
+  <path class="ln" d="M180,430 V478" marker-end="url(#arr)"/>
+  <path class="ln" d="M420,430 V958" marker-end="url(#arr)"/>
+  <path class="ln" d="M620,430 V958" marker-end="url(#arr)"/>
+  <path class="ln" d="M840,430 V478" marker-end="url(#arr)"/>
+
+  <rect x="110" y="442" width="140" height="18" fill="#ffffff"/>
+  <text class="lblb" x="180" y="455" text-anchor="middle">Both approve, &gt; $50k</text>
+  <rect x="362" y="442" width="116" height="32" fill="#ffffff"/>
+  <text class="lblb" x="420" y="455" text-anchor="middle">Officer rejects,</text>
+  <text class="lblb" x="420" y="469" text-anchor="middle">supervisor agrees</text>
+  <rect x="572" y="442" width="96" height="32" fill="#ffffff"/>
+  <text class="lblb" x="620" y="455" text-anchor="middle">Both approve,</text>
+  <text class="lblb" x="620" y="469" text-anchor="middle">≤ $50k</text>
+  <rect x="784" y="442" width="112" height="18" fill="#ffffff"/>
+  <text class="lblb" x="840" y="455" text-anchor="middle">Supervisor rejects</text>
+
+  <!-- Rework -->
+  <rect class="rw" x="740" y="480" width="200" height="78" rx="6"/>
+  <text class="tb" x="840" y="500" text-anchor="middle">Rework</text>
+  <rect class="chipB" x="752" y="510" width="70" height="16" rx="3"/><text class="chipt" x="787" y="522" text-anchor="middle">Background</text>
+  <text class="t" x="830" y="523">Status = Rework</text>
+  <text class="lbl" x="752" y="546">+ bell notification to submitter</text>
+
+  <!-- go-to back to Officer Review -->
+  <path class="go" d="M940,519 H960 V172 H662" marker-end="url(#arrGo)"/>
+  <rect x="680" y="160" width="152" height="16" fill="#ffffff"/>
+  <text x="756" y="172" text-anchor="middle" font-size="11" font-weight="600" fill="#b86e00">go-to (isGoTo = true)</text>
+
+  <!-- Stage 3: High Value Review -->
+  <rect class="stage" x="20" y="480" width="320" height="110" rx="6"/>
+  <path class="hdr" d="M26,480 H334 A6,6 0 0 1 340,486 V504 H20 V486 A6,6 0 0 1 26,480 z"/>
+  <text class="hdrt" x="34" y="497">Stage 3 · High Value Review</text>
+  <text x="330" y="497" text-anchor="end" font-size="11" fill="#c9e3ff">parallel · first response</text>
+  <rect class="chipB" x="34" y="514" width="70" height="16" rx="3"/><text class="chipt" x="69" y="526" text-anchor="middle">Background</text>
+  <text class="t" x="112" y="527">Status = High Value Review</text>
+  <rect class="chipA" x="34" y="538" width="70" height="16" rx="3"/><text class="chipt" x="69" y="550" text-anchor="middle">Approval</text>
+  <text class="t" x="112" y="551">Finance Reviewers group</text>
+  <rect class="chipA" x="34" y="562" width="70" height="16" rx="3"/><text class="chipt" x="69" y="574" text-anchor="middle">Approval</text>
+  <text class="t" x="112" y="575">Legal Reviewers group</text>
+
+  <path class="ln" d="M180,590 V604" marker-end="url(#arr)"/>
+
+  <!-- Decision: both approve? -->
+  <polygon class="dec" points="180,606 270,640 180,674 90,640"/>
+  <text class="dect" x="180" y="644" text-anchor="middle">Both approve?</text>
+
+  <path class="ln" d="M180,674 V718" marker-end="url(#arr)"/>
+  <text class="lblb" x="188" y="700">yes</text>
+  <path class="ln" d="M270,640 H345 V958" marker-end="url(#arr)"/>
+  <text class="lblb" x="290" y="633">no</text>
+
+  <!-- Stage 4: Director Review -->
+  <rect class="stage" x="40" y="720" width="280" height="80" rx="6"/>
+  <path class="hdr" d="M46,720 H314 A6,6 0 0 1 320,726 V744 H40 V726 A6,6 0 0 1 46,720 z"/>
+  <text class="hdrt" x="54" y="737">Stage 4 · Director Review</text>
+  <rect class="chipA" x="54" y="754" width="70" height="16" rx="3"/><text class="chipt" x="89" y="766" text-anchor="middle">Approval</text>
+  <text class="t" x="132" y="767">Grant Directors group</text>
+  <text class="lbl" x="132" y="786">100% of members (unanimous)</text>
+
+  <path class="ln" d="M180,800 V824" marker-end="url(#arr)"/>
+
+  <!-- Decision: director approve? -->
+  <polygon class="dec" points="180,826 270,860 180,894 90,860"/>
+  <text class="dect" x="180" y="864" text-anchor="middle">All approve?</text>
+
+  <path class="ln" d="M270,860 H345"/>
+  <text class="lblb" x="290" y="853">no</text>
+  <path class="ln" d="M180,894 V1060 H620 V1022" marker-end="url(#arr)"/>
+  <text class="lblb" x="188" y="916">yes</text>
+
+  <!-- End states -->
+  <rect class="no" x="320" y="960" width="200" height="62" rx="6"/>
+  <text class="tb" x="420" y="980" text-anchor="middle">Final Rejected</text>
+  <text class="t" x="420" y="1002" text-anchor="middle">Status = Rejected + bell</text>
+
+  <rect class="ok" x="540" y="960" width="200" height="62" rx="6"/>
+  <text class="tb" x="640" y="980" text-anchor="middle">Final Approved</text>
+  <text class="t" x="640" y="1002" text-anchor="middle">Status = Approved + bell</text>
+
+  <!-- Legend -->
+  <g transform="translate(20,1090)">
+    <rect class="chipA" x="0" y="0" width="70" height="16" rx="3"/><text class="chipt" x="35" y="12" text-anchor="middle">Approval</text>
+    <text class="lbl" x="78" y="12">Approval Step (work item)</text>
+    <rect class="chipB" x="250" y="0" width="70" height="16" rx="3"/><text class="chipt" x="285" y="12" text-anchor="middle">Background</text>
+    <text class="lbl" x="328" y="12">Background Step (Grant_Update_Status)</text>
+    <polygon class="dec" points="580,8 596,0 612,8 596,16"/>
+    <text class="lbl" x="620" y="12">Decision on approvalDecision</text>
+    <path class="go" d="M800,8 H840" marker-end="url(#arrGo)"/>
+    <text class="lbl" x="848" y="12">go-to connector</text>
+    <text class="lbl" x="0" y="40">Only one of the parallel steps locks the record: two locking steps in one stage fail with UNABLE_TO_LOCK_RECORD.</text>
+  </g>
+</svg>

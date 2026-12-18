@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 330" width="980" height="330" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Flow Approval building blocks</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5c6b7a"/></marker>
+    <style>
+      .ln { fill: none; stroke: #5c6b7a; stroke-width: 1.6; }
+      .src { fill: #e6f7f4; stroke: #0b827c; stroke-width: 1.4; }
+      .orc { fill: #eef4ff; stroke: #0176d3; stroke-width: 1.4; }
+      .stage { fill: #ffffff; stroke: #032d60; stroke-width: 1.4; }
+      .hdr { fill: #032d60; }
+      .hdrt { fill: #fff; font-size: 13px; font-weight: 600; }
+      .dec { fill: #fff4e5; stroke: #dd7a01; stroke-width: 1.4; }
+      .end { fill: #feecea; stroke: #ba0517; stroke-width: 1.4; }
+      .box { fill: #fafaf9; stroke: #c9c7c5; stroke-width: 1.2; stroke-dasharray: 5 4; }
+      .t { fill: #181818; font-size: 12px; }
+      .tb { fill: #181818; font-size: 12px; font-weight: 600; }
+      .lbl { fill: #3e3e3c; font-size: 11px; font-weight: 600; }
+      .chipA { fill: #0176d3; } .chipB { fill: #706e6b; }
+      .chipt { fill: #fff; font-size: 10px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- Entry points -->
+  <rect class="src" x="10" y="50" width="160" height="44" rx="22"/>
+  <text class="tb" x="90" y="70" text-anchor="middle">Button / Quick Action</text>
+  <text class="t" x="90" y="85" text-anchor="middle">or another flow</text>
+  <rect class="src" x="10" y="220" width="160" height="44" rx="22"/>
+  <text class="tb" x="90" y="246" text-anchor="middle">Record change</text>
+
+  <rect class="orc" x="200" y="44" width="190" height="56" rx="6"/>
+  <text class="tb" x="295" y="66" text-anchor="middle">Autolaunched</text>
+  <text class="t" x="295" y="84" text-anchor="middle">Approval Orchestration</text>
+  <rect class="orc" x="200" y="214" width="190" height="56" rx="6"/>
+  <text class="tb" x="295" y="236" text-anchor="middle">Record-Triggered</text>
+  <text class="t" x="295" y="254" text-anchor="middle">Approval Orchestration</text>
+
+  <path class="ln" d="M170,72 H198" marker-end="url(#a)"/>
+  <path class="ln" d="M170,242 H198" marker-end="url(#a)"/>
+  <path class="ln" d="M390,72 H410 V150 H438" marker-end="url(#a)"/>
+  <path class="ln" d="M390,242 H410 V150"/>
+
+  <!-- Flow Approval container -->
+  <rect class="box" x="425" y="14" width="545" height="300" rx="10"/>
+  <text class="lbl" x="440" y="34">Flow Approval Process (Flow Builder)</text>
+
+  <!-- Stage 1 -->
+  <rect class="stage" x="440" y="96" width="220" height="108" rx="6"/>
+  <path class="hdr" d="M446,96 H654 A6,6 0 0 1 660,102 V120 H440 V102 A6,6 0 0 1 446,96 z"/>
+  <text class="hdrt" x="454" y="113">Stage 1</text>
+  <rect class="chipA" x="454" y="132" width="70" height="16" rx="3"/><text class="chipt" x="489" y="144" text-anchor="middle">Approval</text>
+  <text class="t" x="532" y="145">work item to approver</text>
+  <rect class="chipB" x="454" y="158" width="70" height="16" rx="3"/><text class="chipt" x="489" y="170" text-anchor="middle">Background</text>
+  <text class="t" x="532" y="171">autolaunched flow</text>
+  <text class="t" x="454" y="194" fill="#3e3e3c" font-size="11">optional evaluation flow</text>
+
+  <path class="ln" d="M660,150 H684" marker-end="url(#a)"/>
+  <polygon class="dec" points="740,116 796,150 740,184 684,150"/>
+  <text class="tb" x="740" y="154" text-anchor="middle">Decision</text>
+
+  <path class="ln" d="M740,116 V80 H818" marker-end="url(#a)"/>
+  <text class="lbl" x="750" y="74">Approved</text>
+  <path class="ln" d="M740,184 V222 H818" marker-end="url(#a)"/>
+  <text class="lbl" x="750" y="240">Rejected</text>
+
+  <rect class="stage" x="820" y="54" width="140" height="52" rx="6"/>
+  <text class="tb" x="890" y="76" text-anchor="middle">Stage 2 … n</text>
+  <text class="t" x="890" y="94" text-anchor="middle">run in sequence</text>
+  <rect class="end" x="820" y="198" width="140" height="48" rx="24"/>
+  <text class="tb" x="890" y="226" text-anchor="middle">End</text>
+</svg>
